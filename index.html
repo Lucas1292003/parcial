@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcial Lenguajes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="formulario">
+            <label for="nombre">Nombre y Apellido:</label>
+            <input type="text" id="nombre" placeholder="Ingrese su Nombre y Apellido">
+            <span id="errorNombre" class="error"></span>
+
+            <label for="dni">DNI:</label>
+            <input type="text" id="dni" placeholder="Ingrese su DNI">
+            <span id="errorDni" class="error"></span>
+
+            <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+            <input type="date" id="fechaNacimiento">
+            <span id="errorFecha" class="error"></span>
+
+            <button type="button" id="btnEnviar">Enviar</button>
+            <button type="button" id="btnPreguntas">Preguntas</button>
+            
+            <div id="mensaje"></div>
+            <div id="respuestasPreguntas"></div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

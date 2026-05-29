@@ -1,0 +1,100 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: whitesmoke;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: black;
+}
+
+input[type="text"],
+input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: blue;
+    outline: none;
+}
+
+.error {
+    color: red;
+    font-size: 0.85em;
+    display: block;
+    margin-bottom: 15px;
+    min-height: 17px;
+}
+
+
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+
+#btnPreguntas {
+    background-color: gray;
+}
+
+#btnPreguntas:hover {
+    background-color: darkgray;
+}
+
+
+#mensajeExito {
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#respuestasPreguntas {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: lightgray;
+    border-left: 4px solid blue;
+    border-radius: 4px;
+    font-size: 0.9em;
+    line-height: 1.6;
+}
+
+#respuestasPreguntas:empty {
+    display: none;
+}
